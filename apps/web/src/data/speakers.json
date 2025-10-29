@@ -1,0 +1,17 @@
+[
+  {
+    "id": "s1",
+    "name": "Kurt",
+    "community": "DE"
+  },
+  {
+    "id": "s2",
+    "name": "Ana",
+    "community": "ES"
+  },
+  {
+    "id": "s3",
+    "name": "Alex",
+    "community": "EN"
+  }
+]

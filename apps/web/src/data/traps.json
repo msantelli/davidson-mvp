@@ -1,0 +1,14 @@
+[
+  {
+    "id": "t1",
+    "lhs": "Snow is white",
+    "rhs": "grass is green",
+    "type": "coextensional"
+  },
+  {
+    "id": "t2",
+    "lhs": "Snow is white",
+    "rhs": "snow is white \u2227 2+2=4",
+    "type": "not-lawlike"
+  }
+]

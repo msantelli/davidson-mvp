@@ -1,0 +1,17 @@
+[
+  {
+    "id": "u1",
+    "text": "Es regnet",
+    "language": "de"
+  },
+  {
+    "id": "u2",
+    "text": "Llueve",
+    "language": "es"
+  },
+  {
+    "id": "u3",
+    "text": "It rains",
+    "language": "en"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "c1",
+    "timeISO": "2025-10-29T12:00:00.000Z",
+    "location": "Berlin",
+    "worldFacts": {
+      "rainingNear(speaker,time)": true
+    }
+  },
+  {
+    "id": "c2",
+    "timeISO": "2025-10-29T12:00:00.000Z",
+    "location": "Madrid",
+    "worldFacts": {
+      "rainingNear(speaker,time)": false
+    }
+  },
+  {
+    "id": "c3",
+    "timeISO": "2025-10-29T12:00:00.000Z",
+    "location": "London",
+    "worldFacts": {
+      "rainingNear(speaker,time)": true
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "o1",
+    "speakerId": "s1",
+    "utteranceId": "u1",
+    "contextId": "c1",
+    "holds": true
+  },
+  {
+    "id": "o2",
+    "speakerId": "s2",
+    "utteranceId": "u2",
+    "contextId": "c2",
+    "holds": false
+  },
+  {
+    "id": "o3",
+    "speakerId": "s3",
+    "utteranceId": "u3",
+    "contextId": "c3",
+    "holds": true
+  }
+]
