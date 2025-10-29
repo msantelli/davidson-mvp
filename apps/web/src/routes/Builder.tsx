@@ -9,22 +9,42 @@ export default function Builder(){
   const { t } = useTranslation()
   const app = useApp()
   const [utteranceId, setUtteranceId] = useState(app.utterances[0]?.id ?? 'u1')
+  const [rhs, setRhs] = useState('rainingNear(speaker,time)')
+
   const utterance = app.utterances.find(u=>u.id===utteranceId)?.text ?? 'Llueve'
-  const score = evaluateCandidate('rainingNear(x,t)', app.holdings, app.contexts)
+
+  // Evaluate the candidate RHS in real-time as user types
+  const score = evaluateCandidate(rhs, app.holdings, app.contexts)
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-xl font-semibold">{t('builder')}</h2>
+    <div className="space-y-6">
       <div>
-        <label className="block text-xs opacity-70">{t('utterance')}</label>
-        <select value={utteranceId} onChange={e=>setUtteranceId(e.target.value)} className="border rounded p-2">
+        <h2 className="text-2xl font-semibold">{t('builder')}</h2>
+        <p className="text-sm opacity-70 mt-1">
+          Construct a T-sentence and see how it scores on Davidson's criteria
+        </p>
+      </div>
+
+      <div>
+        <label className="block text-sm font-semibold mb-2">{t('utterance')}</label>
+        <select
+          value={utteranceId}
+          onChange={e=>setUtteranceId(e.target.value)}
+          className="border rounded-lg p-2 w-full"
+        >
           {app.utterances.map(u=>(<option key={u.id} value={u.id}>{u.text}</option>))}
         </select>
       </div>
-      <TSBuilder utterance={utterance} />
+
+      <TSBuilder
+        utterance={utterance}
+        rhs={rhs}
+        onRhsChange={setRhs}
+      />
+
       <div className="space-y-2">
-        <div className="text-sm opacity-70">{t('score')}</div>
-        <ScoreCard score={score} />
+        <div className="text-sm font-semibold">{t('score')}</div>
+        <ScoreCard score={score} rhs={rhs} />
       </div>
     </div>
   )
