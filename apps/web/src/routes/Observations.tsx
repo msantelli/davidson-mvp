@@ -15,7 +15,7 @@ export default function Observations(){
   const [holds, setHolds] = useState(true)
 
   useEffect(()=>{
-    // load seeds only once
+    // TODO: Replace direct mutation with a store initializer action so other views re-render when seeds load.
     if(app.speakers.length===0){
       app.speakers.push(...(speakersSeed as any))
       app.utterances.push(...(utterancesSeed as any))
@@ -25,6 +25,7 @@ export default function Observations(){
   },[])
 
   const add = ()=>{
+    // TODO: Polyfill crypto.randomUUID for older browsers before shipping widely.
     const o: HoldingTrue = { id: crypto.randomUUID(), speakerId, utteranceId, contextId, holds }
     app.addObservation(o)
   }
@@ -70,6 +71,7 @@ export default function Observations(){
               const s = app.speakers.find(x=>x.id===o.speakerId)
               const u = app.utterances.find(x=>x.id===o.utteranceId)
               const c = app.contexts.find(x=>x.id===o.contextId)
+              // TODO: Handle missing joins instead of relying on non-null assertions when contexts/speakers are absent.
               return (
                 <tr key={o.id} className="border-b">
                   <td>{s?.name}</td>

@@ -34,6 +34,7 @@ export default function TarskiLab() {
             ? 'Ejemplo: Predicado "rainingNear" en tres contextos'
             : 'Example: "rainingNear" predicate across three contexts'}
         </h3>
+        {/* TODO: Provide a fallback or loading state when contexts are not yet hydrated so the table renders predictably. */}
         <TruthTable
           predicate="rainingNear"
           contexts={app.contexts}

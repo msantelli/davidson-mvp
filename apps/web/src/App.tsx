@@ -15,6 +15,7 @@ export default function App() {
             <Link to="/builder">{t('builder')}</Link>
             <Link to="/restriction">{t('restriction')}</Link>
             <Link to="/tarski">{t('tarski')}</Link>
+            <Link to="/t-theory">{t('tTheory')}</Link>
             <Link to="/metaphor">{t('metaphor')}</Link>
           </nav>
           <div className="flex items-center gap-2 text-sm">

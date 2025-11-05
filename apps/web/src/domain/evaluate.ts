@@ -46,6 +46,7 @@ function calculateCharityScore(rhs: string, obs: HoldingTrue[], worlds: Context[
     const relevantFact = Object.keys(context.worldFacts).find(key =>
       key.toLowerCase().includes(predicateName.toLowerCase())
     )
+    // TODO: Replace the substring heuristic with structured predicate parsing so we avoid accidental matches.
 
     if (relevantFact) {
       const factValue = context.worldFacts[relevantFact]

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import trapsData from '../data/traps.json'
+// TODO: Use trapsData to drive examples instead of the hard-coded list so updates stay in sync.
 
 type TSentence = {
   id: string

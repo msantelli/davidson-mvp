@@ -9,6 +9,7 @@ import Builder from './routes/Builder'
 import RestrictionLab from './routes/RestrictionLab'
 import TarskiLab from './routes/TarskiLab'
 import MetaphorPlay from './routes/MetaphorPlay'
+import TTheoryLab from './routes/TTheoryLab'
 import './i18n'
 
 const router = createBrowserRouter([
@@ -21,6 +22,7 @@ const router = createBrowserRouter([
       { path: 'builder', element: <Builder /> },
       { path: 'restriction', element: <RestrictionLab /> },
       { path: 'tarski', element: <TarskiLab /> },
+      { path: 't-theory', element: <TTheoryLab /> },
       { path: 'metaphor', element: <MetaphorPlay /> },
     ]
   }

@@ -17,7 +17,7 @@ npm run dev
 - React Router
 - Zustand (state)
 - i18next (ES/EN switch)
-- Minimal routes: Tour, Observations, Builder, RestrictionLab, TarskiLab, MetaphorPlay
+- Minimal routes: Tour, Observations, Builder, RestrictionLab, TarskiLab, T-Theory Lab, MetaphorPlay
 - Seed data & simple scoring stub (evaluate.ts)
 
 ## Scripts

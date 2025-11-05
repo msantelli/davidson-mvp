@@ -42,6 +42,7 @@ __pycache__/
 
 # AI assistant files
 CLAUDE.md
+AGENTS.md
 .cursor/
 .cursorrules
 .github/copilot-instructions.md
